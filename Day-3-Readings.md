@@ -4,7 +4,7 @@
   * Literal - gives the ability to add one or more keys/values pairs
   
   * Constructed - have to add everything one by one
-  * [ ] and .b syntax will still pull the location from the object
+  * "[ ]" and ".b" syntax will still pull the location from the object
 *Computed Property Names
   * specified by an expression, surrounded by a [ ] pair, in the key-name position of an object-literal declaration: (example from _You Don't Know JavaScript_)
            var myObject = {

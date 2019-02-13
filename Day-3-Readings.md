@@ -1,4 +1,4 @@
-# ## 12-Feb-18
+# 12-Feb-18
 
 * 2 types of Objects:
   * Literal - gives the ability to add one or more keys/values pairs

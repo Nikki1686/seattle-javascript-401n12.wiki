@@ -1,1 +1,21 @@
-will
+# 4-Mar-19
+
+* **Middleware**
+  * Types
+    * Validate
+    * Save
+    * Remove
+    * Init
+  * Supports
+    * count
+    * deleteMany
+    * deleteOne
+    * find
+    * findOne
+    * findOneAndDelete
+    * findOneAndRemove
+    * findOneAndUpdate
+    * remove
+    * update
+    * updateOne
+    * updateMany

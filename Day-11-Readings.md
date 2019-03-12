@@ -5,3 +5,4 @@
   * SAML - Security Assertion Markup Language (SAML) - The most recommended version is 2.0, since it is very feature complete and provides a strong security. Like OpenId, SAML uses identity providers, but unlike OpenId, it is XML-based and provides more flexibility. Example-SAP ERP, SharePoint
 * Password Managers
    * Programs that automate management of large number of different credentials, including memorizing and filling-in, generating random passwords on different sites
+* JSON Web Token

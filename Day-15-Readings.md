@@ -9,3 +9,7 @@
         * Left, Root, Right
       3. Postorder
         * Left, Right, Root
+    * Output of traversal types
+      * Preorder: A, B, D, E, C, F
+      * Inorder: D, B, E, A, F, C
+      * Postorder: D, E, B, F, C, A

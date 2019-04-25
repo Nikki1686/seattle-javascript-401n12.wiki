@@ -4,9 +4,28 @@
      `function Welcome(props) {
      return <h1>Hello, {props.name}</h1>;
      }`
- * uses 'required'
- * path names indicated by: /, ./, or ../
+ 
+    Or when using ES6:
+`class Welcome extends React.Component {`
+  `render() {`
+    `return <h1>Hello, {this.props.name}</h1>;`
+  `}`
+`}`
+ * How To Convert a Function into a Class for React:
+`Create an ES6 class, with the same name, that extends React.Component.
 
-* Maps substitute objects to store key/value pairs. They are stored as 2-element arrays or [key, value].
+Add a single empty method to it called render().
 
-*REST parameters-takes a list of parameters and converts them into an array.
+Move the body of the function into the render() method.
+
+Replace props with this.props in the render() body.
+
+Delete the remaining empty function declaration.`
+
+  * Handling Events in React
+     * React events are named using camelCase, rather than lowercase.
+     * With JSX you pass a function as the event handler, rather than a string.
+
+  * `<button onClick={activateLasers}>`
+  `Activate Lasers`
+`</button>`

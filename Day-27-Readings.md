@@ -1,9 +1,9 @@
 ## 24-Apr-19
 * **Components**  accept inputs (called “props”) and return React elements describing what should appear on the 
   screen.
-    `function Welcome(props) {
-  return <h1>Hello, {props.name}</h1>;
-}`
+     `function Welcome(props) {
+     return <h1>Hello, {props.name}</h1>;
+     }`
  * uses 'required'
  * path names indicated by: /, ./, or ../
 

@@ -1,6 +1,6 @@
 ## 6-May-19
-* Stack- a data structure that consists of nodes.
- * Push
+* Conditional Redering - In React, you can create distinct components that encapsulate behavior you need.
+* Can you use React to similar to JavaScript to make Lists and Keys.
  * Pop
  * Top
  * Peek - will view the Top node of the stack.

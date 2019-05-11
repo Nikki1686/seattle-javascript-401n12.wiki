@@ -7,4 +7,5 @@
     defined as string constants.
 * **Action creators** are exactly that—functions that create actions.
   * Action creators simply return an action
+* **Reducers** specify how the application's state changes in response to actions sent to the store.
 

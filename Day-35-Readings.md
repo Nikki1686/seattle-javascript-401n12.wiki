@@ -9,4 +9,5 @@
   2. The element is stored in the hash table where it can be quickly retrieved using hashed key.
 
      `hash = hashfunc(key)`
+
      `index = hash % array_size`
